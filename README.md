@@ -58,8 +58,6 @@ by an autonomous AI agent, a double-extortion ransomware crew that took a Window
 overnight, and a malware-free state-sponsored APT found only because a proactive hunt went
 looking.
 
-Written up as method rather than answers, so nothing here spoils a live hunt.
-
 ## 🛡️ Vulnerability Management
 
 **[Vulnerability Management Program](https://github.com/paudel01anurag/vulnerability-management-program)** — Tenable, Windows Server 2025
