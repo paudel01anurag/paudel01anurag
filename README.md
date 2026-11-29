@@ -60,7 +60,7 @@ looking.
 
 Written up as method rather than answers, so nothing here spoils a live hunt.
 
-## ⚠️ Vulnerability Management
+## 🛡️ Vulnerability Management
 
 **[Windows 11 DISA STIG Remediation](https://github.com/paudel01anurag/windows-11-stig-remediation)** — PowerShell
 
