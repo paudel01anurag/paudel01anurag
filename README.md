@@ -62,6 +62,12 @@ Written up as method rather than answers, so nothing here spoils a live hunt.
 
 ## ⚠️ Vulnerability Management
 
+**[Windows 11 DISA STIG Remediation](https://github.com/paudel01anurag/windows-11-stig-remediation)** — PowerShell
+
+Findings from credentialed Tenable compliance scans against the DISA Windows 11 STIG, each
+closed with its own remediation script. One script per STIG ID, with an elevation check and
+built-in verification that reports pass or fail.
+
 **Tenable vulnerability management program** — *lab work, write-up in progress*
 
 Scan coverage validation, asset and tag hygiene, and remediation prioritised by business
