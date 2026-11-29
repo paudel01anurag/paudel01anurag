@@ -71,9 +71,9 @@ back to one end-of-life application.
 
 **[Windows 11 DISA STIG Remediation](https://github.com/paudel01anurag/windows-11-stig-remediation)** — PowerShell
 
-Findings from credentialed Tenable compliance scans against the DISA Windows 11 STIG, each
-closed with its own remediation script. One script per STIG ID, with an elevation check and
-built-in verification that reports pass or fail.
+Ten findings from credentialed Tenable compliance scans against the DISA Windows 11 STIG,
+each closed with its own remediation script and confirmed by a rescan. Registry policy,
+audit policy and Kerberos settings, one script per STIG ID with built-in verification.
 
 ## 💻 Software & Product
 
