@@ -10,28 +10,20 @@ with it.
 
 ---
 
-## 🌐 Web Security Research
+## 🛡️ Vulnerability Management
 
-**[Multi-Vector Web Risk Analysis — 99,987 Domain Study](https://github.com/paudel01anurag/web-security-header-analysis)** — master's final project
+**[Vulnerability Management Program](https://github.com/paudel01anurag/vulnerability-management-program)** — Tenable, Windows Server 2025
 
-A passive five-vector risk assessment of 99,987 domains from the Tranco list, scoring HTTP
-security headers, DNS and email authentication, TLS, attack surface and third-party
-dependency integrity under CVSS-inspired weighting. 99.99% scan coverage.
+One full remediation cycle on a deliberately vulnerable lab server: seven credentialed scans,
+six remediation rounds, and a rescan after every fix. 21 of 24 baseline findings closed,
+including every critical and high. Grouping by root cause showed that 17 of the 24 traced
+back to one end-of-life application.
 
-> **94.2% of sites loading external JavaScript ship no Subresource Integrity hashes.** Of
-> 35,083 sites pulling in third-party code, only 315 verify it. That is an unguarded
-> supply-chain path across almost the entire sample.
->
-> **95.1% of sites would look at least 20 points safer under any single-vector audit** than
-> under the composite score. One tool is not an assessment.
+**[Windows 11 DISA STIG Remediation](https://github.com/paudel01anurag/windows-11-stig-remediation)** — PowerShell
 
-DNSSEC sits at 4.9% adoption and Content-Security-Policy at 16.4%, while TLS 1.3 reaches
-88.3% and not a single domain negotiated TLS 1.1 or below. TLS modernisation succeeded.
-Everything else stalled.
-
-[Full findings report](https://github.com/paudel01anurag/web-security-header-analysis/blob/main/analysis/findings.md)
-· [Figures](https://github.com/paudel01anurag/web-security-header-analysis/tree/main/analysis/figures)
-· [Data tables](https://github.com/paudel01anurag/web-security-header-analysis/tree/main/analysis/tables)
+Ten findings from credentialed Tenable compliance scans against the DISA Windows 11 STIG,
+each closed with its own remediation script and confirmed by a rescan. Registry policy,
+audit policy and Kerberos settings, one script per STIG ID with built-in verification.
 
 ## 🔍 Digital Forensics & Incident Response
 
@@ -58,20 +50,28 @@ by an autonomous AI agent, a double-extortion ransomware crew that took a Window
 overnight, and a malware-free state-sponsored APT found only because a proactive hunt went
 looking.
 
-## 🛡️ Vulnerability Management
+## 🌐 Web Security Research
 
-**[Vulnerability Management Program](https://github.com/paudel01anurag/vulnerability-management-program)** — Tenable, Windows Server 2025
+**[Multi-Vector Web Risk Analysis — 99,987 Domain Study](https://github.com/paudel01anurag/web-security-header-analysis)** — master's final project
 
-One full remediation cycle on a deliberately vulnerable lab server: seven credentialed scans,
-six remediation rounds, and a rescan after every fix. 21 of 24 baseline findings closed,
-including every critical and high. Grouping by root cause showed that 17 of the 24 traced
-back to one end-of-life application.
+A passive five-vector risk assessment of 99,987 domains from the Tranco list, scoring HTTP
+security headers, DNS and email authentication, TLS, attack surface and third-party
+dependency integrity under CVSS-inspired weighting. 99.99% scan coverage.
 
-**[Windows 11 DISA STIG Remediation](https://github.com/paudel01anurag/windows-11-stig-remediation)** — PowerShell
+> **94.2% of sites loading external JavaScript ship no Subresource Integrity hashes.** Of
+> 35,083 sites pulling in third-party code, only 315 verify it. That is an unguarded
+> supply-chain path across almost the entire sample.
+>
+> **95.1% of sites would look at least 20 points safer under any single-vector audit** than
+> under the composite score. One tool is not an assessment.
 
-Ten findings from credentialed Tenable compliance scans against the DISA Windows 11 STIG,
-each closed with its own remediation script and confirmed by a rescan. Registry policy,
-audit policy and Kerberos settings, one script per STIG ID with built-in verification.
+DNSSEC sits at 4.9% adoption and Content-Security-Policy at 16.4%, while TLS 1.3 reaches
+88.3% and not a single domain negotiated TLS 1.1 or below. TLS modernisation succeeded.
+Everything else stalled.
+
+[Full findings report](https://github.com/paudel01anurag/web-security-header-analysis/blob/main/analysis/findings.md)
+· [Figures](https://github.com/paudel01anurag/web-security-header-analysis/tree/main/analysis/figures)
+· [Data tables](https://github.com/paudel01anurag/web-security-header-analysis/tree/main/analysis/tables)
 
 ## 💻 Software & Product
 
