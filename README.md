@@ -25,6 +25,14 @@ Ten findings from credentialed Tenable compliance scans against the DISA Windows
 each closed with its own remediation script and confirmed by a rescan. Registry policy,
 audit policy and Kerberos settings, one script per STIG ID with built-in verification.
 
+**[Statue Capital Inc. Vulnerability Management Program](https://github.com/paudel01anurag/statue-capital-vulnerability-management)** — *in progress*
+
+A vulnerability management program run end to end for a fictional 18-person ecommerce
+company: written policy, asset inventory, scanning, risk-based prioritisation,
+change-managed remediation, risk exceptions and metrics. Planning is complete, with the
+company profile, asset list and lab design published. The policy is next, and no scans have
+been run yet.
+
 ## 🔍 Digital Forensics & Incident Response
 
 **[MySQL Database Extortion Case Study](https://github.com/paudel01anurag/mysql-dfir-case-study)**
