@@ -31,8 +31,9 @@ A vulnerability management program run end to end for a fictional 18-person ecom
 company: written policy, asset inventory, scanning, risk-based prioritisation,
 change-managed remediation, risk exceptions and metrics. The plan and the policy are
 published: criticality tiers, remediation deadlines, an exception process and a mapping to
-NIST SP 800-53, CIS Controls and PCI DSS. Building the lab is next, and no scans have been
-run yet.
+NIST SP 800-53, CIS Controls and PCI DSS. The lab is built: four hosts in Azure (two
+Ubuntu, two Windows Server), each with documented weaknesses, a scanning account and a
+snapshot. The asset inventory and baseline scans are next, and no scans have been run yet.
 
 ## 🔍 Digital Forensics & Incident Response
 
