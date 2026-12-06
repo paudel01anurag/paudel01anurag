@@ -12,7 +12,7 @@ with it.
 
 ## 🛡️ Vulnerability Management
 
-**[Vulnerability Management Program](https://github.com/paudel01anurag/vulnerability-management-program)** — Tenable, Windows Server 2025
+**[Vulnerability Remediation Cycle](https://github.com/paudel01anurag/vulnerability-remediation-cycle)** — Tenable, Windows Server 2025
 
 One full remediation cycle on a deliberately vulnerable lab server: seven credentialed scans,
 six remediation rounds, and a rescan after every fix. 21 of 24 baseline findings closed,
