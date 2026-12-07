@@ -33,7 +33,9 @@ change-managed remediation, risk exceptions and metrics. The plan and the policy
 published: criticality tiers, remediation deadlines, an exception process and a mapping to
 NIST SP 800-53, CIS Controls and PCI DSS. The lab is built: four hosts in Azure (two
 Ubuntu, two Windows Server), each with documented weaknesses, a scanning account and a
-snapshot. The asset inventory and baseline scans are next, and no scans have been run yet.
+snapshot. The asset register and the baseline are done: four credentialed scans returned
+1,165 findings, 247 of them Critical. Prioritisation is next, and nothing has been fixed
+yet.
 
 ## 🔍 Digital Forensics & Incident Response
 
