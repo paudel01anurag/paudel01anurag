@@ -34,8 +34,9 @@ published: criticality tiers, remediation deadlines, an exception process and a 
 NIST SP 800-53, CIS Controls and PCI DSS. The lab is built: four hosts in Azure (two
 Ubuntu, two Windows Server), each with documented weaknesses, a scanning account and a
 snapshot. The asset register and the baseline are done: four credentialed scans returned
-1,165 findings, 247 of them Critical. Prioritisation is next, and nothing has been fixed
-yet.
+1,165 findings, 247 of them Critical by CVSS. Prioritisation is done: with EPSS and the
+CISA KEV catalog applied under the policy, 363 findings are Critical, and the 1,165
+findings come down to 20 fixes. Remediation is next, and nothing has been fixed yet.
 
 ## 🔍 Digital Forensics & Incident Response
 
