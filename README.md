@@ -57,13 +57,14 @@ support either.
 **[Threat Hunting Lab](https://github.com/paudel01anurag/threat-hunting-lab)** — KQL in
 Microsoft Sentinel and Defender for Endpoint
 
-Thirteen completed hunts on the LogN Pacific and Cyber Range platforms, 361 flags, each
+Fourteen completed hunts on the LogN Pacific and Cyber Range platforms, 392 flags, each
 worked from a brief alone with no dashboards or starting indicators. They span
 phishing to domain compromise and source-code theft, MFA fatigue to business email
 compromise and wire fraud, malware hidden inside legitimate services, two intrusions driven
 by an autonomous AI agent, a double-extortion ransomware crew that took a Windows domain
-overnight, and a malware-free state-sponsored APT found only because a proactive hunt went
-looking.
+overnight, a malware-free state-sponsored APT found only because a proactive hunt went
+looking, and an internet-facing AI agent builder turned into an execution service while
+its alerts fired all night into a queue nobody was reading.
 
 ## 🌐 Web Security Research
 
