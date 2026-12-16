@@ -36,11 +36,12 @@ Ubuntu, two Windows Server), each with documented weaknesses, a scanning account
 snapshot. The asset register and the baseline are done: four credentialed scans returned
 1,165 findings, 247 of them Critical by CVSS. Prioritisation is done: with EPSS and the
 CISA KEV catalog applied under the policy, 363 findings are Critical, and the 1,165
-findings come down to 20 fixes. Remediation is under way: four change-managed updates took
+findings come down to 20 fixes. Remediation is under way: five change-managed updates took
 both web servers from 522 findings each to 9 reported and the finance server from 29 to
-14, each confirmed by a rescan. On the first deadline, 271 of 311 Critical findings were
+10, each confirmed by a rescan. On the first deadline, 271 of 311 Critical findings were
 closed and confirmed; the 8 that were missed are recorded in an overdue report with a
-dated plan. The workstation is next.
+dated plan, and 4 of them have been closed since. The database upgrade and the
+workstation are next.
 
 ## 🔍 Digital Forensics & Incident Response
 
