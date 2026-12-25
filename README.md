@@ -28,25 +28,9 @@ audit policy and Kerberos settings, one script per STIG ID with built-in verific
 **[Statue Capital Inc. Vulnerability Management Program](https://github.com/paudel01anurag/statue-capital-vulnerability-management)** — *in progress*
 
 A vulnerability management program run end to end for a fictional 18-person ecommerce
-company: written policy, asset inventory, scanning, risk-based prioritisation,
-change-managed remediation, risk exceptions and metrics. The plan and the policy are
-published: criticality tiers, remediation deadlines, an exception process and a mapping to
-NIST SP 800-53, CIS Controls and PCI DSS. The lab is built: four hosts in Azure (two
-Ubuntu, two Windows Server), each with documented weaknesses, a scanning account and a
-snapshot. The asset register and the baseline are done: four credentialed scans returned
-1,165 findings, 247 of them Critical by CVSS. Prioritisation is done: with EPSS and the
-CISA KEV catalog applied under the policy, 363 findings are Critical, and the 1,165
-findings come down to 20 fixes. Remediation is under way: seven change-managed updates
-took both web servers from 522 findings each to 9 reported, the finance server from 29
-to 5 and the workstation from 92 to 4, each confirmed by a rescan. One more change was a
-planned failure, to test the rollback: the server was restored from its snapshot in under
-four minutes. On the first deadline, 271 of 311 Critical findings were closed and
-confirmed; the 8 that were missed are recorded in an overdue report with a dated plan,
-and 7 of them have been closed since. The last one, a database past end of support,
-cannot be patched: it is covered by a 30-day risk exception with a compensating control,
-a firewall restriction that failed its first test and was corrected before approval. The
-second deadline was missed: the workstation's 52 Critical findings were closed four days
-late, and that is reported too. Settings fixes and metrics are next.
+company, in a four-host Azure lab I built: written policy, asset inventory, credentialed
+scanning, risk-based prioritisation (CVSS, EPSS, CISA KEV), change-managed remediation,
+a risk exception and metrics. Remediation is under way.
 
 ## 🔍 Digital Forensics & Incident Response
 
