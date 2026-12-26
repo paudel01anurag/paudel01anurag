@@ -32,6 +32,17 @@ company, in a four-host Azure lab I built: written policy, asset inventory, cred
 scanning, risk-based prioritisation (CVSS, EPSS, CISA KEV), change-managed remediation,
 a risk exception and metrics. Remediation is under way.
 
+## 🔌 Networking
+
+**[Statue Capital Network](https://github.com/paudel01anurag/statue-capital-network)** — Cisco Packet Tracer, Cisco IOS · *in progress*
+
+The office and warehouse network of the same fictional company, designed and configured by
+hand in a Packet Tracer simulation: eight VLANs carved from one /24, 802.1Q trunks, routing
+between VLANs on one router, DHCP with relay, DNS, six access lists and NAT to a simulated
+internet. Each phase has a dated record and the screenshots behind its checks: 32 checks,
+all with the expected result, one only after a fix. The first DHCP failure was traced hop by
+hop to a service left switched off. Hardening the network devices is next.
+
 ## 🔍 Digital Forensics & Incident Response
 
 **[MySQL Database Extortion Case Study](https://github.com/paudel01anurag/mysql-dfir-case-study)**
@@ -100,7 +111,7 @@ access.
 ## 🛠️ Tools & Technologies
 
 `Microsoft Sentinel` · `Defender for Endpoint` · `KQL` · `Tenable` · `Azure` · `Entra ID` ·
-`Python` · `PowerShell` · `SQL` · `MITRE ATT&CK` · `NIST CSF`
+`Cisco Packet Tracer` · `Cisco IOS` · `Python` · `PowerShell` · `SQL` · `MITRE ATT&CK` · `NIST CSF`
 
 ---
 
