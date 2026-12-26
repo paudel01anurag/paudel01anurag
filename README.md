@@ -34,7 +34,7 @@ a risk exception and metrics. Remediation is under way.
 
 ## 🔌 Networking
 
-**[Statue Capital Network](https://github.com/paudel01anurag/statue-capital-network)** — Cisco Packet Tracer, Cisco IOS
+**[Statue Capital Inc. Network](https://github.com/paudel01anurag/statue-capital-network)** — Cisco Packet Tracer, Cisco IOS
 
 The office and warehouse network of the same fictional company, designed and configured by
 hand in a Packet Tracer simulation: eight VLANs carved from one /24, 802.1Q trunks, routing
