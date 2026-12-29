@@ -6,7 +6,7 @@ Before this I co-founded and ran a technology company that won 13 government con
 Nepal, which is where I learned what a control actually costs the people who have to live
 with it.
 
-**Currently seeking roles in GRC, third-party risk, security analysis or vulnerability management.**
+
 
 ---
 
