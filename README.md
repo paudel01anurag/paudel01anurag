@@ -73,7 +73,7 @@ in the process environment.
 
 ## 🌐 Web Security Research
 
-**[Security Posture of the Mid-Popularity Web](https://github.com/paudel01anurag/web-security-header-analysis)** — Python, began as my master's final project
+**[Multi-Vector Risk Analysis of Mid-Popularity Web Domains](https://github.com/paudel01anurag/web-security-header-analysis)** — Python, master's final project
 
 A passive scan of 99,987 websites across HTTP headers, DNS and email authentication, TLS,
 attack surface and third-party scripts. The 84,014 that responded were scored.
