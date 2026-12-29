@@ -73,26 +73,20 @@ in the process environment.
 
 ## 🌐 Web Security Research
 
-**[Multi-Vector Web Risk Analysis — 99,987 Domain Study](https://github.com/paudel01anurag/web-security-header-analysis)** — master's final project
+**[Security Posture of the Mid-Popularity Web](https://github.com/paudel01anurag/web-security-header-analysis)** — Python, began as my master's final project
 
-A passive five-vector risk assessment of 99,987 domains from the Tranco list, scoring HTTP
-security headers, DNS and email authentication, TLS, attack surface and third-party
-dependency integrity under CVSS-inspired weighting. 99.99% scan coverage.
+A passive scan of 99,987 websites across HTTP headers, DNS and email authentication, TLS,
+attack surface and third-party scripts. The 84,014 that responded were scored.
 
-> **94.2% of sites loading external JavaScript ship no Subresource Integrity hashes.** Of
-> 35,083 sites pulling in third-party code, only 315 verify it. That is an unguarded
-> supply-chain path across almost the entire sample.
+> **94.2% of sites loading external JavaScript use no Subresource Integrity hashes.** Of
+> 35,083 such sites, only 315 hash every external script.
 >
-> **95.1% of sites would look at least 20 points safer under any single-vector audit** than
-> under the composite score. One tool is not an assessment.
+> **One check says little about the rest.** The five area scores are almost unrelated: no
+> pair has a correlation stronger than 0.20 in either direction.
 
-DNSSEC sits at 4.9% adoption and Content-Security-Policy at 16.4%, while TLS 1.3 reaches
-88.3% and not a single domain negotiated TLS 1.1 or below. TLS modernisation succeeded.
-Everything else stalled.
-
-[Full findings report](https://github.com/paudel01anurag/web-security-header-analysis/blob/main/analysis/findings.md)
+[Findings](https://github.com/paudel01anurag/web-security-header-analysis/blob/main/analysis/findings.md)
+· [Methodology](https://github.com/paudel01anurag/web-security-header-analysis/blob/main/METHODOLOGY.md)
 · [Figures](https://github.com/paudel01anurag/web-security-header-analysis/tree/main/analysis/figures)
-· [Data tables](https://github.com/paudel01anurag/web-security-header-analysis/tree/main/analysis/tables)
 
 ## 💻 Software & Product
 
