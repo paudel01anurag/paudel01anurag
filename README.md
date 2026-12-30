@@ -26,12 +26,12 @@ Ten findings from credentialed Tenable compliance scans against the DISA Windows
 each closed with its own remediation script and confirmed by a rescan. Registry policy,
 audit policy and Kerberos settings, one script per STIG ID with built-in verification.
 
-**[Statue Capital Inc. Vulnerability Management Program](https://github.com/paudel01anurag/statue-capital-vulnerability-management)** — *in progress*
+**[Statue Capital Inc. Vulnerability Management Program](https://github.com/paudel01anurag/statue-capital-vulnerability-management)**
 
 A vulnerability management program run end to end for a fictional 18-person ecommerce
 company, in a four-host Azure lab I built: written policy, asset inventory, credentialed
 scanning, risk-based prioritisation (CVSS, EPSS, CISA KEV), change-managed remediation,
-a risk exception and metrics. Remediation is under way.
+a risk exception and metrics.
 
 ## 🔌 Networking
 
