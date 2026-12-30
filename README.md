@@ -1,4 +1,4 @@
-# Anurag Paudel — Cybersecurity & Risk Portfolio 🔐
+# Anurag Paudel — Cybersecurity & Networking Portfolio 🔐
 
 Cybersecurity practitioner with an engineering background and an MBA, working where security
 meets the business: risk, governance, third-party assurance and vulnerability management.
