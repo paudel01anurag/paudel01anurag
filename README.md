@@ -1,7 +1,8 @@
 # Anurag Paudel — Cybersecurity & Networking Portfolio 🔐
 
 Cybersecurity practitioner with an engineering background and an MBA, working where security
-meets the business: risk, governance, third-party assurance and vulnerability management.
+meets the business: vulnerability management, networking, and governance, risk and
+compliance (GRC).
 Before this I co-founded and ran a technology company that won 13 government contracts in
 Nepal, which is where I learned what a control actually costs the people who have to live
 with it.
